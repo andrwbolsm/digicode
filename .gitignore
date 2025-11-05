@@ -1,0 +1,13 @@
+# Vivado / XSim
+tp3.sim/
+*.wdb
+*.log
+*.jou
+xsim.dir/
+*.pb
+*.str
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
